@@ -1,4 +1,4 @@
-# Stage#1
+# Stage#2
 
 ## Concept
 
@@ -13,10 +13,16 @@ EXPERIENCE VERTUAL REALITY CAR RACING
 
 ## 코스
 
-1. 레이싱 스쿨 OR 자유운전
-2. 레이싱
+1. 영국, 호주 자유운전 (투어 및 테스트 드라이빙)
+2. 레이싱 (코스 난이도 선택)
 
 ## Games
 
-* FORZA HORIZON 5 (XBOX ONE X 4K, Oculus Quest 2)
-* PROJECT CARS 3 (XBOX ONE X 4K, Oculus Quest 2)
+* [FORZA HORIZON 5](https://www.youtube.com/watch?v=6u5WdKOogZg) (XBOX ONE X 4K, Oculus Quest 2)
+* [PROJECT CARS 3](https://www.youtube.com/watch?v=V9oI1-7JRaw) (XBOX ONE X 4K, Oculus Quest 2)
+
+## 주의점
+
+ - VR고글을 사용할 경우 15분을 넘기지 말 것
+ - 구토, 멀미를 느끼는지 관찰할 것
+ - 어지러움을 느끼면 커브드 모니터를 사용하도록 배치
