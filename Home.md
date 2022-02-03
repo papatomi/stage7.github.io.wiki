@@ -8,6 +8,7 @@
 - 몰입감 넘치는 7가지 리얼리티 게임이 있는 곳!
 - 당신이 만날 7가지 특별한 경험!
 - 아이와 떠나는 7가지 환상체험!
+- 7가지 탈 것들을 모두 운전해보는 곳!
 
 ## Target
 
@@ -36,6 +37,7 @@
    * VR All in One Sports (볼링, 야구, 양궁, 농구)   
    * VR Thrill of the Fight! (boxing)
    * VR 낚시 (fishing)
+   * Video console game XBOX SX War thunder (전차, 비행기) 
 
 3. Facilities
    - Cafeteria (커피,음료,빵,군대식 부식세트)
