@@ -18,7 +18,7 @@
 ## Stage 구성
 
 1. [stage#1](github/wiki/stage1) : off-load Trail Racing
-2. stage#2 : on-load Drift Racing(x) - 
+2. stage#2 : on-load Drift Racing(x) - VR Project CARS 2
 3. stage#3 : screen Shooting Camp
 4. stage#4 : battle Tank Racing
 5. stage#5 : Flight School(x) - Robot Battle
