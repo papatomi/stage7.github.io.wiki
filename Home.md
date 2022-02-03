@@ -17,14 +17,39 @@
 
 ## Stage 구성
 
-1. [stage#1](https://github.com/papatomi/stage7.github.io/wiki/stage1) : off-load Trail Racing
-2. stage#2 : on-load Drift Racing(x) - VR Project CARS 2
-3. stage#3 : screen Shooting Camp
-4. stage#4 : battle Tank Racing
-5. stage#5 : Flight School(x) - Robot Battle
-6. stage#6 : outdoor Boat Racing
-7. stage#7 : outdoor Cart Racing
-8. 부가오락시설
-9. 편의시설
+1. Core contents
+   - [stage#1](https://github.com/papatomi/stage7.github.io/wiki/stage1) : off-load Trail Racing
+   - stage#2 : on-load Drift Racing(x) - VR Project CARS 2
+   - stage#3 : screen Shooting Camp
+   - stage#4 : battle Tank Racing
+   - stage#5 : Flight School(x) - Robot Battle
+   - stage#6 : outdoor Boat Racing
+   - stage#7 : outdoor Cart Racing
+
+2. Sub contents
+   - VR Beat Saber
+   - Airsoft Shooting zone
+   - VR Flight Simulator
+   - VR All in One Sports (볼링, 야구, 양궁, 농구)
+   - VR Thrill of the Fight! (boxing)
+
+3. Facilities
+   - Cafeteria (커피,음료,빵,군대식 부식세트)
+   - Photozone
+
+4. Outdoor 
+   - tank 렌탈 전용트랙 자유 운전 (50분)
+   - buggy 렌탈 전용트랙 자유 운전 (50분)
+   - Dron 렌탈 전용트랙 자유 연습 (50분)
 
 
+## 수익모델
+  1. Ticket (경기참여)
+  2. 관람권
+  3. 식음료
+  4. 완구기념품
+  5. 렌탈
+  6. 부가오락 결재
+  7. Youtube 채널수익
+  8. IoT 모듈 판매
+  9. 서비스 모델 라이센싱 판매
