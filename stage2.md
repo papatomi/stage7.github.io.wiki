@@ -5,7 +5,8 @@
 최고의 퀄리티로 마치 진짜 운전하는 착각에 빠질듯한 VR CAR RACING 에 참여해보자.   
 EXPERIENCE VIRTUAL REALITY CAR RACING
 
-<img src="https://github.com/papatomi/stage7.github.io/blob/main/assets/img/FORZA.jpg" width="100%" title="FORZA" alt="FORZA"></img>
+<img src="https://github.com/papatomi/stage7.github.io/blob/main/assets/img/FORZA.jpg" width="100%" title="FORZA" alt="FORZA"></img>   
+<img src="https://github.com/papatomi/stage7.github.io/blob/main/assets/img/FORZA2.jpg" width="100%" title="FORZA2" alt="FORZA2"></img>
 
 ## 참여
 
