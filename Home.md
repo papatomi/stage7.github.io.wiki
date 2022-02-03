@@ -20,7 +20,7 @@
 
 1. Core contents
    - [stage#1](https://github.com/papatomi/stage7.github.io/wiki/stage1) : off-load Trail Racing
-   - stage#2 : on-load Drift Racing(x) - VR Project CARS 2
+   - stage#2 : on-load Drift Racing(x) - VR Project CARS 3
    - stage#3 : screen Shooting Camp
    - stage#4 : battle Tank Racing
    - stage#5 : Flight School(x) - Robot Battle
@@ -34,6 +34,7 @@
    * VR Flight Simulator   
    * VR All in One Sports (볼링, 야구, 양궁, 농구)   
    * VR Thrill of the Fight! (boxing)
+   * VR 낚시 (fishing)
 
 3. Facilities
    - Cafeteria (커피,음료,빵,군대식 부식세트)
