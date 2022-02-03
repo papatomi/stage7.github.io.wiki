@@ -30,6 +30,7 @@
 2. Sub contents
 
    * Airsoft Shooting zone  
+   * 양궁게임
    * VR Beat Saber    
    * VR Flight Simulator   
    * VR All in One Sports (볼링, 야구, 양궁, 농구)   
