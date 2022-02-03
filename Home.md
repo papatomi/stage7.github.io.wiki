@@ -27,19 +27,20 @@
    - stage#7 : outdoor Cart Racing
 
 2. Sub contents
-   - VR Beat Saber
-   - Airsoft Shooting zone
-   - VR Flight Simulator
-   - VR All in One Sports (볼링, 야구, 양궁, 농구)
-   - VR Thrill of the Fight! (boxing)
+
+   * Airsoft Shooting zone  
+   * VR Beat Saber    
+   * VR Flight Simulator   
+   * VR All in One Sports (볼링, 야구, 양궁, 농구)   
+   * VR Thrill of the Fight! (boxing)
 
 3. Facilities
    - Cafeteria (커피,음료,빵,군대식 부식세트)
    - Photozone
 
 4. Outdoor 
-   - tank 렌탈 전용트랙 자유 운전 (50분)
-   - buggy 렌탈 전용트랙 자유 운전 (50분)
+   - Tank 렌탈 전용트랙 자유 운전 (50분)
+   - Buggy 렌탈 전용트랙 자유 운전 (50분)
    - Dron 렌탈 전용트랙 자유 연습 (50분)
 
 
@@ -53,3 +54,9 @@
   7. Youtube 채널수익
   8. IoT 모듈 판매
   9. 서비스 모델 라이센싱 판매
+
+## 인원구분
+
+| 경기참여자 | 관람객 | 진행요원 | 관리요원 | 판매원 |
+| --- | --- | --- | --- | --- |
+| 35 | 52 | 10 | 1 | 2 |
