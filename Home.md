@@ -1,8 +1,8 @@
 # Welcome to the stage7 wiki!
 
-| Mission | 우리는 사람들에게 특별한 경험을 제공한다! |
-| --- | --- | 
-| + | IoT + FPV 기술로 여지껏 접하지 못한 특별한 경험을 제공한다! |
+## Mission
+* 우리는 사람들에게 특별한 경험을 제공한다!
+* IoT + FPV 기술로 여지껏 접하지 못한 특별한 경험을 제공한다!
 
 ## Stage7
 - 몰입감 넘치는 7가지 리얼리티 게임이 있는 곳!
@@ -21,17 +21,18 @@
 
 1. Core contents
    - [stage#1](https://github.com/papatomi/stage7.github.io/wiki/stage1) : off-load Trail Racing
-   - stage#2 : on-load Drift Racing(x) - VR Project CARS 3
-   - stage#3 : screen Shooting Camp
-   - stage#4 : battle Tank Racing
-   - stage#5 : Flight School(x) - Robot Battle
-   - stage#6 : outdoor Boat Racing
-   - stage#7 : outdoor Cart Racing
+   - [stage#2](https://github.com/papatomi/stage7.github.io/wiki/stage2) : on-load Drift Racing(x) - VR Project CARS 3
+   - [stage#3](https://github.com/papatomi/stage7.github.io/wiki/stage3) : screen Shooting Camp
+   - [stage#4](https://github.com/papatomi/stage7.github.io/wiki/stage4) : battle Tank Racing
+   - [stage#5](https://github.com/papatomi/stage7.github.io/wiki/stage5) : Flight School(x) - Robot Battle
+   - [stage#6](https://github.com/papatomi/stage7.github.io/wiki/stage6) : outdoor Boat Racing
+   - [stage#7](https://github.com/papatomi/stage7.github.io/wiki/stage7) : outdoor Cart Racing
 
 2. Sub contents
 
    * Airsoft Shooting zone  
    * 양궁게임
+   * Mini RC Car Racing (mini stage)
    * VR Beat Saber    
    * VR Flight Simulator   
    * VR All in One Sports (볼링, 야구, 양궁, 농구)   
