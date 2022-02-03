@@ -1,7 +1,8 @@
 # Welcome to the stage7 wiki!
 
-## stage7
- - 몰입감 넘치는 7가지 리얼리티 게임이 있는 곳!
+## Stage7
+- 몰입감 넘치는 7가지 리얼리티 게임이 있는 곳!
+- 당신이 만날 7가지 특별한 경험!
 
 ## Target
 
@@ -9,5 +10,17 @@
 2. 2-30대 남녀
 3. 10대 학생
 4. 단체
+
+## Stage 구성
+
+1. [stage#1](naver.com) : off-load Trail Racing
+2. stage#2 : on-load Drift Racing(x) - 
+3. stage#3 : screen Shooting Camp
+4. stage#4 : battle Tank Racing
+5. stage#5 : Flight School(x) - Robot Battle
+6. stage#6 : outdoor Boat Racing
+7. stage#7 : outdoor Cart Racing
+8. 부가오락시설
+9. 편의시설
 
 
