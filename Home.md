@@ -17,6 +17,11 @@
 3. 10대 학생
 4. 단체
 
+## Key Message
+
+ * 엄마, 아빠와 함께 즐기는 신나는 놀이
+ * 볼거리 넘치는 미래 놀이터
+
 ## Stage 구성
 
 1. Core contents
@@ -39,6 +44,7 @@
    * VR Thrill of the Fight! (boxing)
    * VR 낚시 (fishing)
    * Video console game XBOX SX War thunder (전차, 비행기) 
+   * Screen 축구
 
 3. Facilities
    - Cafeteria (커피,음료,빵,군대식 부식세트)
@@ -48,6 +54,8 @@
    - Tank 렌탈 전용트랙 자유 운전 (50분)
    - Buggy 렌탈 전용트랙 자유 운전 (50분)
    - Dron 렌탈 전용트랙 자유 연습 (50분)
+   - 어린이 트랙 (50분)
+   - RC Owner는 1만원 2시간
 
 
 ## 수익모델
