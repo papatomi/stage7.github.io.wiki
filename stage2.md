@@ -20,8 +20,8 @@ EXPERIENCE VIRTUAL REALITY CAR RACING
 
 ## Games
 
-* [FORZA HORIZON 5](https://www.youtube.com/watch?v=6u5WdKOogZg) (XBOX ONE X 4K, [Oculus Quest 2](https://www.oculus.com/quest-2/?locale=ko_KR))
-* [PROJECT CARS 3](https://www.youtube.com/watch?v=V9oI1-7JRaw) (XBOX ONE X 4K, [Oculus Quest 2](https://www.oculus.com/quest-2/?locale=ko_KR))
+* [FORZA HORIZON 5](https://www.youtube.com/watch?v=6u5WdKOogZg) ([XBOX SERIES X 4K](https://www.xbox.com/ko-KR/consoles/xbox-series-x), [Oculus Quest 2](https://www.oculus.com/quest-2/?locale=ko_KR))
+* [PROJECT CARS 3](https://www.youtube.com/watch?v=V9oI1-7JRaw) ([XBOX SERIES X 4K](https://www.xbox.com/ko-KR/consoles/xbox-series-x), [Oculus Quest 2](https://www.oculus.com/quest-2/?locale=ko_KR))
 
 ## 주의점
 
