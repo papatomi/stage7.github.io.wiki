@@ -2,8 +2,10 @@
 
 ## Concept
 
-VR로 실제 레이싱에 참여해보자.   
-EXPERIENCE VERTUAL REALITY CAR RACING
+VR로 마치 진짜 운전하는 착각에 빠질듯한 레이싱에 참여해보자.   
+EXPERIENCE VIRTUAL REALITY CAR RACING
+
+<img src="https://github.com/papatomi/stage7.github.io/blob/main/assets/img/FORZA.jpg" width="100%" title="FORZA" alt="FORZA"></img>
 
 ## 참여
 
