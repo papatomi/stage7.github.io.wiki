@@ -10,8 +10,8 @@ EXPERIENCE GREAT BATTLE RACING
 
 ## Motive
 ![bt](https://img.youtube.com/vi/u1e1F3Txc5M/maxresdefault.jpg)
-<img src="https://github.com/papatomi/stage7.github.io/blob/main/assets/img/tanktank.jpg" height="300px"/>
-<img src="https://i.pinimg.com/originals/fa/19/03/fa1903aec5334c1ba30f056fddc2f011.jpg" height="300px"/>
+<img src="https://github.com/papatomi/stage7.github.io/blob/main/assets/img/tanktank.jpg" height="270px"/>
+<img src="https://i.pinimg.com/originals/fa/19/03/fa1903aec5334c1ba30f056fddc2f011.jpg" height="270px"/>
 - [탱크 바이애슬론 영상보기](https://www.youtube.com/watch?v=0w3DvqAKvgI&t=5s)   
 
 ## 특징
