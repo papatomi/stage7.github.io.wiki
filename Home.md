@@ -9,10 +9,10 @@
 - 당신이 만날 7가지 특별한 경험!
 - 아이와 떠나는 7가지 환상체험!
 
-## 특장점
-- Smart Controller
+## Stage7 Special
+- Smart Controller + Oculus Quest2
 - Smart Diorama 연출력 (시각적으로 돈이 아깝지 않음)
-- Smart Management (게임진행 및 CRM, 현장 PROMOTION)
+- Smart Management (게임진행, 점수환산, 쿠폰부여 및 정산, CRM, 현장 PROMOTION, 영상 방송송출 통합관리)
 
 ## Target
 
@@ -30,10 +30,10 @@
 
 1. Core contents
    - [stage#1](https://github.com/papatomi/stage7.github.io/wiki/stage1) : off-load Trail Racing
-   - [stage#2](https://github.com/papatomi/stage7.github.io/wiki/stage2) : on-load Drift Racing(x) - VR Project CARS 3
+   - [stage#2](https://github.com/papatomi/stage7.github.io/wiki/stage2) : ~~on-load Drift Racing(x)~~ - VR Project CARS 3
    - [stage#3](https://github.com/papatomi/stage7.github.io/wiki/stage3) : screen Shooting Camp
    - [stage#4](https://github.com/papatomi/stage7.github.io/wiki/stage4) : battle Tank Racing
-   - [stage#5](https://github.com/papatomi/stage7.github.io/wiki/stage5) : Flight School(x) - Robot Battle
+   - [stage#5](https://github.com/papatomi/stage7.github.io/wiki/stage5) : ~~Flight School(x)~~ - Robot Battle
    - [stage#6](https://github.com/papatomi/stage7.github.io/wiki/stage6) : outdoor Boat Racing
    - [stage#7](https://github.com/papatomi/stage7.github.io/wiki/stage7) : outdoor Cart Racing
 
@@ -42,6 +42,7 @@
    * Airsoft Shooting zone  
    * 양궁게임
    * Mini RC Car Racing (mini stage)
+   * [VR RIDE4](https://www.youtube.com/watch?v=WUkwH9WmmBA) (Motor Cycle)
    * VR Beat Saber    
    * VR Flight Simulator   
    * VR All in One Sports (볼링, 야구, 양궁, 농구)   
