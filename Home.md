@@ -9,7 +9,7 @@
 - 당신이 만날 7가지 특별한 경험!
 - 아이와 떠나는 7가지 환상체험!
 
-## Stage7 Special
+## Only Stage7
 - Smart Controller + Oculus Quest2
 - Smart Diorama 연출력 (시각적으로 돈이 아깝지 않음)
 - Smart Management (게임진행, 점수환산, 쿠폰부여 및 정산, CRM, 현장 PROMOTION, 영상 방송송출 통합관리)
