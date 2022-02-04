@@ -9,7 +9,7 @@
 EXPERIENCE GREAT BATTLE RACING
 
 ## Motive
-![bt](https://thumbnews.nateimg.co.kr/view610///news.nateimg.co.kr/orgImg/cb/2021/09/07/202109071620244967_0.jpg)
+![bt](https://github.com/papatomi/stage7.github.io/blob/main/assets/img/tanktank.jpg)
 - [탱크 바이애슬론 영상보기](https://www.youtube.com/watch?v=0w3DvqAKvgI&t=5s)
 
 ## 특징
