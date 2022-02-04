@@ -39,17 +39,16 @@
 
 2. Sub contents
 
-   * Airsoft Shooting zone  
-   * 양궁게임
-   * Mini RC Car Racing (mini stage)
+   * [Airsoft Shooting](https://www.youtube.com/watch?v=T3JFjs06u5w&t=52s) zone  
+   * [Mini RC Car Racing](https://www.youtube.com/watch?v=gtGzl6BwY9k) (mini stage)
    * [VR RIDE4](https://www.youtube.com/watch?v=WUkwH9WmmBA) (Motor Cycle)
-   * VR Beat Saber    
-   * VR Flight Simulator   
-   * VR All in One Sports (볼링, 야구, 양궁, 농구)   
-   * VR Thrill of the Fight! (boxing)
-   * VR 낚시 (fishing)
-   * Video console game XBOX SX War thunder (전차, 비행기) 
-   * Screen 축구
+   * [VR Beat Saber](https://www.youtube.com/watch?v=osLI5sIbve8)
+   * [VR Flight Simulator](https://www.youtube.com/watch?v=OPebr2NHqLw)   
+   * [VR All in One Sports](https://www.youtube.com/watch?v=s_LMVNerCac&t=3782s) (볼링, 야구, 양궁, 농구)   
+   * [VR CREED](https://www.youtube.com/watch?v=fU55mMwCuB8&t=110s) (boxing)
+   * [VR 낚시](https://www.youtube.com/watch?v=4qvXphwOtT8&t=80s) (fishing)
+   * [Video console game XBOX SX War thunder](https://www.youtube.com/watch?v=kgZF6KGwnjU&t=58s) (전차, 비행기) 
+   * [Screen 축구](https://www.youtube.com/watch?v=B-TbYH4jiAk&t=110s)
 
 3. Facilities
    - Cafeteria (커피,음료,빵,군대식 부식세트)
