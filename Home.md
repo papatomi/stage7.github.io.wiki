@@ -1,14 +1,18 @@
-# Welcome to the stage7 wiki!
+# Welcome to the Stage7 wiki!
 
 ## Mission
 * 우리는 사람들에게 즐겁고 특별한 경험을 제공한다!
 * 우리는 IoT + FPV 기술로 몰입감 넘치는 Exciting한 경험을 제공한다!
 
 ## Stage7
-- 몰입감 넘치는 7가지 리얼리티 게임이 있는 곳!
+- 몰입감 넘치는 7가지 리얼리티 게임 테마파크!
 - 당신이 만날 7가지 특별한 경험!
 - 아이와 떠나는 7가지 환상체험!
-- 7가지 탈 것들을 모두 운전해보는 곳!
+
+## 특장점
+- Smart Controller
+- Smart Diorama 연출력 (시각적으로 돈이 아깝지 않음)
+- Smart Management (게임진행 및 CRM, 현장 PROMOTION)
 
 ## Target
 
