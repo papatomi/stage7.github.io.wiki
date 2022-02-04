@@ -39,7 +39,7 @@
 
 2. Sub contents
 
-   * [Airsoft Shooting](https://www.youtube.com/watch?v=T3JFjs06u5w&t=52s) zone  
+   * [Motion Sensor Airsoft Shooting](https://www.youtube.com/watch?v=G176xVgsZxg) zone  
    * [Mini RC Car Racing](https://www.youtube.com/watch?v=gtGzl6BwY9k) (mini stage)
    * [VR RIDE4](https://www.youtube.com/watch?v=WUkwH9WmmBA) (Motor Cycle)
    * [VR Beat Saber](https://www.youtube.com/watch?v=osLI5sIbve8)
