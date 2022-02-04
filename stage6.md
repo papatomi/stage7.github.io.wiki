@@ -14,8 +14,8 @@
 - [영상보기](https://www.youtube.com/watch?v=lYJanr8Ms_w&t=420s)
 - [대회영상](https://www.youtube.com/watch?v=sYNwmQaLU5M&t=90s)
 
-<img src="https://github.com/papatomi/stage7.github.io/blob/main/assets/img/boat06.jpg" height="230px" />
-<img src="https://github.com/papatomi/stage7.github.io/blob/main/assets/img/boat04.jpg" height="230px" />
+<img src="https://github.com/papatomi/stage7.github.io/blob/main/assets/img/boat06.jpg" height="220px" />
+<img src="https://github.com/papatomi/stage7.github.io/blob/main/assets/img/boat04.jpg" height="220px" />
 
 ## 특징
 - RACING + FPV + (AR)
