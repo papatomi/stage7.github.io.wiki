@@ -4,8 +4,8 @@
 
 ## Concept
 
-실제 존재하는 4X4 자동차 JEEP, 브롱코, 디펜더, 블레이저, 지바겐 1/10 SCALE 로 미션 클리어!   
-1/10 scale Truck 으로 산악 오프로드 여행을 떠나요.   
+실제와 똑같은 디테일 끝판왕 4X4 1/10 SCALE 자동차로 미션 클리어!   
+1/10 scale Truck 으로 산악 오프로드 탐험을 떠나요.   
 EXPERIENCE GREAT OFF-ROAD ADVENTURES
 
 ## 참여
