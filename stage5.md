@@ -45,7 +45,7 @@ MOTION SYNC ROBOT으로 겨루는 토너먼트 배틀 게임!
 * 서브 링
 * 관람석, 대형영상 (빔 프로젝터)
 
-<img src="https://image.yes24.com/goods/95906254/XL" height="300px" />
-<img src="http://image.kyobobook.co.kr/newimages/giftshop_new/goods/400/1910/hot1608193347602.jpg" height="300px" />
-<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO8cQmh2_faq3NHmM33KB9YBLowm_0X8fVvw&usqp=CAU" height="300px" />
+<img src="https://image.yes24.com/goods/95906254/XL" height="270px" />
+<img src="http://image.kyobobook.co.kr/newimages/giftshop_new/goods/400/1910/hot1608193347602.jpg" height="270px" />
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO8cQmh2_faq3NHmM33KB9YBLowm_0X8fVvw&usqp=CAU" height="270px" />
 
