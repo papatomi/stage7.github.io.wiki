@@ -1,5 +1,7 @@
 # Stage#2
 
+**Virtual Reality CAR Racing Game**
+
 ## Concept
 
 최고의 퀄리티로 마치 진짜 운전하는 착각에 빠질듯한 VR CAR RACING 에 참여해보자.   
@@ -10,9 +12,9 @@ EXPERIENCE VIRTUAL REALITY CAR RACING
 
 ## 참여
 
-| 팀 | 시간 | 세부 구성 | 인터벌 |
-| --- | --- | --- | --- |
-|6명|20분|2구간|10분|
+| 팀 | 시간 | 세부 구성 | 인터벌 | 장비 |
+| --- | --- | --- | --- | --- |
+|6명|20분|2구간|10분| 1인칭 오큘러스 |
 
 ## 코스
 
