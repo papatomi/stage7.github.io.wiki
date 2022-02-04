@@ -13,6 +13,8 @@ MOTION SYNC ROBOT으로 겨루는 토너먼트 배틀 게임!
 - [영상보기](https://www.youtube.com/watch?v=BvMHSS8xueg)
 - [대회영상](https://www.youtube.com/watch?v=EseEu9WgOuw)
 
+<img src="https://imgc.1300k.com/aaaaaib/events/plan/130000/129031_listbnr_45ab64dfc949c68d24cc.jpg" width="100%" />
+
 ## 특징
 - ROBOT + MOTION SYNC + AR
 - 퀄리티 있는 경기 아레나
@@ -46,4 +48,4 @@ MOTION SYNC ROBOT으로 겨루는 토너먼트 배틀 게임!
 <img src="https://image.yes24.com/goods/95906254/XL" height="300px" />
 <img src="http://image.kyobobook.co.kr/newimages/giftshop_new/goods/400/1910/hot1608193347602.jpg" height="300px" />
 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO8cQmh2_faq3NHmM33KB9YBLowm_0X8fVvw&usqp=CAU" height="300px" />
-<img src="https://imgc.1300k.com/aaaaaib/events/plan/130000/129031_listbnr_45ab64dfc949c68d24cc.jpg" width="100%" />
+
