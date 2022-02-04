@@ -1,12 +1,14 @@
 # Stage#1
 
-**OFF-LOAD TRAIL RACING**
+**OFF-LOAD TRAIL RACING**   
 
 ## Concept
 
 실제와 똑같은 디테일 끝판왕 4X4 1/10 SCALE 자동차로 미션 클리어!   
 1/10 scale Truck 으로 산악 오프로드 탐험을 떠나요.   
 EXPERIENCE GREAT OFF-ROAD ADVENTURES
+
+![jeep](https://github.com/papatomi/stage7.github.io/blob/main/assets/img/off_00.jpg)
 
 ## 참여
 
@@ -47,3 +49,6 @@ EXPERIENCE GREAT OFF-ROAD ADVENTURES
 * 경사
 * 시소다리
 * 터널
+
+![jeep](https://github.com/papatomi/stage7.github.io/blob/main/assets/img/off_01.jpg)   
+![jeep](https://github.com/papatomi/stage7.github.io/blob/main/assets/img/off_02.jpg)
