@@ -34,6 +34,7 @@ OUTDOOR에서 시원한 강바람을 느끼며 즐기는 카트 레이싱!
 
 ## 장비
 * [전기 CART 1인용](https://www.youtube.com/watch?v=nkLPO5O8bbU)
+* [카트 안전커버](https://www.gokartingworld.com.au/our-go-karts/)
 
 ## 연출
 
