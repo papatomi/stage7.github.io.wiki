@@ -69,6 +69,7 @@
 3. Facilities
    - Cafeteria (커피,음료,빵,군대식 부식세트)
    - Photozone
+   - Toy Shop
 
 4. Outdoor 
    - Tank 렌탈 전용트랙 자유 운전 (50분)
