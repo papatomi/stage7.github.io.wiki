@@ -7,8 +7,8 @@
 OUTDOOR에서 시원한 강바람을 느끼며 즐기는 카트 레이싱!
 제한된 속도 내에서 마음껏 경주를 즐겨요.
 
-<img src="https://github.com/papatomi/stage7.github.io/blob/main/assets/img/CART01.jpg" height="280px" />
-<img src="https://github.com/papatomi/stage7.github.io/blob/main/assets/img/CART02.jpg" height="280px" />
+<img src="https://github.com/papatomi/stage7.github.io/blob/main/assets/img/CART01.jpg" height="300px" />
+<img src="https://github.com/papatomi/stage7.github.io/blob/main/assets/img/CART02.jpg" height="300px" />
 
 ## 특징
 - RACING
