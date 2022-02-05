@@ -42,3 +42,4 @@ OUTDOOR에서 시원한 강바람을 느끼며 즐기는 카트 레이싱!
 
 <img src="https://github.com/papatomi/stage7.github.io/blob/main/assets/img/CART.jpg"  height="320px" />
 <img src="https://github.com/papatomi/stage7.github.io/blob/main/assets/img/CART03.jpg"  height="320px" />
+<img src="https://github.com/papatomi/stage7.github.io/blob/main/assets/img/CART04.jpg"  />
