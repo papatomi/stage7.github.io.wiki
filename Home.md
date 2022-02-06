@@ -120,4 +120,4 @@
 </details>
 
 ## PLANS
-- [탈 것, 운전에 대한 경험](/wiki/plans)
+- [탈 것, 운전에 대한 경험](https://github.com/papatomi/stage7.github.io/wiki/plans)
