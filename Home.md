@@ -58,13 +58,13 @@
 
    * [Motion Sensor Airsoft Shooting](https://www.youtube.com/watch?v=G176xVgsZxg) zone  
    * [Mini RC Car Racing](https://www.youtube.com/watch?v=gtGzl6BwY9k) (mini stage)
-   * [VR RIDE4](https://www.youtube.com/watch?v=WUkwH9WmmBA) (Motor Cycle)
+   * [VIDEO CONSOLE RIDE4](https://www.youtube.com/watch?v=WUkwH9WmmBA) (Motor Cycle)
    * [VR Beat Saber](https://www.youtube.com/watch?v=osLI5sIbve8)
    * [VR Flight Simulator](https://www.youtube.com/watch?v=OPebr2NHqLw)   
    * [VR All in One Sports](https://www.youtube.com/watch?v=s_LMVNerCac&t=3782s) (볼링, 야구, 양궁, 농구)   
    * [VR CREED](https://www.youtube.com/watch?v=fU55mMwCuB8&t=110s) (boxing)
    * [VR 낚시](https://www.youtube.com/watch?v=4qvXphwOtT8&t=80s) (fishing)
-   * [Video console game XBOX SX War thunder](https://www.youtube.com/watch?v=kgZF6KGwnjU&t=58s) (전차, 비행기) 
+   * [Video CONSOLE game XBOX SX War thunder](https://www.youtube.com/watch?v=kgZF6KGwnjU&t=58s) (전차, 비행기) 
    * [Screen 축구](https://www.youtube.com/watch?v=B-TbYH4jiAk&t=110s)
 
 3. Facilities
