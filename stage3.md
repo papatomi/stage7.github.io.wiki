@@ -37,7 +37,7 @@
 
 ## 관련영상
 
-* [영상1](https://www.youtube.com/watch?v=OGFfZMuOg44&t=28s)
+* [영상1](https://www.youtube.com/watch?v=V4c8JEebf74)
 * [영상2](https://www.youtube.com/watch?v=cP60iI4PHTI)
 
 ## 장비
