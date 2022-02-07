@@ -35,7 +35,12 @@
 * ~~[Target zone](https://www.youtube.com/watch?v=ttsqQ54WAHU&list=PL4EUojIRenRJpYcrTecGpZqrjtsweIG5S&t=70s)~~
 * [Killing Space](https://www.youtube.com/watch?v=f5ObnozfVd0&t=125s)
 
+## 장비
+
+- 3인 1스크린 2개 = 1세트 (앞뒤로 배치 총 2세트 준비)
+
 <img src="http://www.ccdn.co.kr/news/photo/201704/458745_102809_719.jpg" height="250px" alt="gun"></img>
 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-IACkQ4PYw3GPXxWIMGpY9s8MPW0HBC9pnw&usqp=CAU"  height="250px" alt="gun"></img>
 <img src="https://blog.kakaocdn.net/dn/3hhax/btq231Yc8DV/sEAkYnABLUoWI8OoVKbPO1/img.jpg" width="100%" alt="gun"></img>
+<img src="http://db.kookje.co.kr/news2000/photo/2017/1207/L20171207.22018001208i3.jpg" width="100%"/>
 
