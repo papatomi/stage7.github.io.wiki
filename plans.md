@@ -14,7 +14,7 @@
 
 ![RIDE](https://techstory.in/wp-content/uploads/2021/10/Ride4.png) <br>
 
-* [산악자전거 MTB](https://www.youtube.com/watch?v=_qqf27WN5Vk)
+* [산악자전거 MTB](https://www.youtube.com/watch?v=_qqf27WN5Vk&t=1s)
 
 ![MTB](https://i.ytimg.com/vi/xA3YBWQZ9uE/maxresdefault.jpg) <br>
 
