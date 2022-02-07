@@ -35,7 +35,7 @@
 * ~~[Target zone](https://www.youtube.com/watch?v=ttsqQ54WAHU&list=PL4EUojIRenRJpYcrTecGpZqrjtsweIG5S&t=70s)~~
 * [Killing Space](https://www.youtube.com/watch?v=f5ObnozfVd0&t=125s)
 
-<img src="http://www.ccdn.co.kr/news/photo/201704/458745_102809_719.jpg" height="300px" alt="gun"></img>
-<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-IACkQ4PYw3GPXxWIMGpY9s8MPW0HBC9pnw&usqp=CAU"  height="300px" alt="gun"></img>
+<img src="http://www.ccdn.co.kr/news/photo/201704/458745_102809_719.jpg" height="260px" alt="gun"></img>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-IACkQ4PYw3GPXxWIMGpY9s8MPW0HBC9pnw&usqp=CAU"  height="260px" alt="gun"></img>
 <img src="https://blog.kakaocdn.net/dn/3hhax/btq231Yc8DV/sEAkYnABLUoWI8OoVKbPO1/img.jpg" width="100%" alt="gun"></img>
 
