@@ -25,6 +25,13 @@ EXPERIENCE GREAT BATTLE RACING
 | --- | --- | --- | --- | --- |
 |6명|30분|3구간|10분| 1, 3인칭 |
 
+## 장비
+
+* Stage7 전용 Smart Controller (AR)
+
+<img src="https://github.com/papatomi/stage7.github.io/blob/main/assets/img/control.jpg" width="100%"/>
+
+
 ## 코스
 
 1. 전차병 학교 (조작, 전차포 사격, 아이템 설명)
