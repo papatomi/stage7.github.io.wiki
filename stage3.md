@@ -38,8 +38,8 @@
 ## 장비
 
 - 3인 1스크린 2개 = 1세트 (앞뒤로 배치 총 2세트 준비)
-<img src="http://db.kookje.co.kr/news2000/photo/2017/1207/L20171207.22018001208i3.jpg" height="290px"/>
-<img src="https://blog.kakaocdn.net/dn/bCuerG/btq26oloj80/vwELDFuEirffNqJMWrwYE0/img.jpg" height="290px"/>
+<img src="https://mblogthumb-phinf.pstatic.net/MjAxOTA4MDNfMjI0/MDAxNTY0Nzg3OTc4MzYx.bnEcw-XPFw_GZOvCAmVuN08KmL4bXbATdS-KvRg6daUg.WrAPbtLwiQgwgzQzxCTnRaKRfiRX3Wdy8DxsYR9PUHsg.JPEG.soddoug87/NaverBlog_20190803_081938_05.jpg?type=w2" height="330px"/>
+<img src="https://blog.kakaocdn.net/dn/bCuerG/btq26oloj80/vwELDFuEirffNqJMWrwYE0/img.jpg" height="330px"/>
 
 <img src="http://www.ccdn.co.kr/news/photo/201704/458745_102809_719.jpg" height="250px" alt="gun"></img>
 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-IACkQ4PYw3GPXxWIMGpY9s8MPW0HBC9pnw&usqp=CAU"  height="250px" alt="gun"></img>
