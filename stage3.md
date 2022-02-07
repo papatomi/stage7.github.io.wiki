@@ -35,6 +35,11 @@
 * ~~[Target zone](https://www.youtube.com/watch?v=ttsqQ54WAHU&list=PL4EUojIRenRJpYcrTecGpZqrjtsweIG5S&t=70s)~~
 * [Killing Space](https://www.youtube.com/watch?v=f5ObnozfVd0&t=125s)
 
+## 관련영상
+
+* [영상1](https://www.youtube.com/watch?v=OGFfZMuOg44&t=28s)
+* [영상2](https://www.youtube.com/watch?v=cP60iI4PHTI)
+
 ## 장비
 
 - 3인 1스크린 2개 = 1세트 (앞뒤로 배치 총 2세트 준비)
