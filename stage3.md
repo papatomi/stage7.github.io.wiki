@@ -35,6 +35,10 @@
 * ~~[Target zone](https://www.youtube.com/watch?v=ttsqQ54WAHU&list=PL4EUojIRenRJpYcrTecGpZqrjtsweIG5S&t=70s)~~
 * [Killing Space](https://www.youtube.com/watch?v=f5ObnozfVd0&t=125s)
 
+## 게임세팅
+
+* [게임 경기상세 설정화면 영상](https://www.youtube.com/watch?v=cZtPKv9UzPY)
+
 ## 관련영상
 
 * [영상1](https://www.youtube.com/watch?v=V4c8JEebf74)
