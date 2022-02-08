@@ -120,4 +120,7 @@
 </details>
 
 ## PLANS
-- [탈 것, 운전에 대한 경험](https://github.com/papatomi/stage7.github.io/wiki/plans)
+- [탈 것, 운전에 대한 모든 경험 제공](https://github.com/papatomi/stage7.github.io/wiki/plans)
+- RC REMOTE TO IoT SMART REMOTE MODULE 제품화
+- AR 접목 (PYTHON OPEN CV OR FRAMEWORK)   
+
