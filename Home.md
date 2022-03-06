@@ -46,7 +46,7 @@
 ## Stage 구성
 
 1. Core contents
-   - [stage#1](https://github.com/papatomi/stage7.github.io/wiki/stage1) : off-load Trail Racing
+   - [stage#1](https://github.com/papatomi/stage7.github.io/wiki/stage1) : off-Road Trail Racing
    - [stage#2](https://github.com/papatomi/stage7.github.io/wiki/stage2) : ~~on-load Drift Racing(x)~~ - VR Project CARS 3
    - [stage#3](https://github.com/papatomi/stage7.github.io/wiki/stage3) : screen Shooting Camp
    - [stage#4](https://github.com/papatomi/stage7.github.io/wiki/stage4) : battle Tank Racing
